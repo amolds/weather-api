@@ -1,0 +1,26 @@
+# Gradle build output
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Kotlin/Java compiled artifacts
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment/config secrets
+.env
+.env.*
+
+# Ktor run artifacts (if created locally)
+*.hprof
+

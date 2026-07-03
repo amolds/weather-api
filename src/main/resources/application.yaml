@@ -1,0 +1,14 @@
+ktor:
+  deployment:
+    port: 8080
+  db:
+    driverClassName: "com.microsoft.sqlserver.jdbc.SQLServerDriver"
+    jdbcUrl: "jdbc:sqlserver://localhost:1433;databaseName=master;encrypt=true;trustServerCertificate=true"
+    username: ""
+    password: ""
+    maximumPoolSize: 10
+    minimumIdle: 2
+    connectionTimeout: 30000
+  application:
+    modules:
+      - com.olds.RoutingKt.configureRouting
